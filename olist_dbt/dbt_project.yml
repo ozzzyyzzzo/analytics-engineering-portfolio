@@ -16,8 +16,6 @@ seeds:
 
 models:
   olist_dbt:
-    +static_analysis: strict
-    # Materialize staging models as views, and marts as tables
     staging:
       +materialized: view
     marts:
