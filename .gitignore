@@ -226,3 +226,6 @@ logs/
 target/
 dbt_packages/
 exports/
+.venv/
+__pycache__/
+data/raw/

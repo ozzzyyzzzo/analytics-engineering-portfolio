@@ -1,0 +1,4 @@
+pandas for working with tables
+duckdb for writing to your database from Python
+requests for calling the API
+pyarrow, which Pandas needs to read and write Parquet files in Task 4
